@@ -202,13 +202,16 @@ Asimismo, se establecieron mecanismos de trazabilidad, seguimiento de actividade
 ## Cuestionario
 
 1. ¿Qué evidencia del piloto demuestra que se aplicó un proceso definido y qué evidencia faltaría para demostrar su adopción organizacional?
+
 La aplicación de un proceso definido se demuestra mediante la ficha del proceso, los requisitos establecidos, el tablero Kanban, el registro de incidencias, las ejecuciones de GitHub Actions y la matriz de trazabilidad. Estas evidencias permiten comprobar que se siguieron actividades organizadas para identificar, corregir y verificar defectos.
 Para demostrar su adopción organizacional, faltarían evidencias de que el proceso se utiliza en otros proyectos, registros de capacitación del personal, revisiones independientes y documentación que demuestre su aplicación continua dentro de la organización.
 
 3. ¿Cómo se distingue la verificación del código de la validación de RQ-02 en el caso trabajado?
+
 La verificación del código consiste en comprobar que la implementación cumple con las especificaciones técnicas mediante revisiones y pruebas automatizadas. En el caso trabajado, se utilizaron Ruff para el análisis estático y unittest para comprobar el funcionamiento de la función.
 Por otro lado, la validación de RQ-02 consiste en comprobar que el programa cumple con la necesidad establecida en el requisito: aplicar un descuento de S/ 10 a las compras iguales o superiores a S/ 100. Para ello, se comprobaron los casos de S/ 100 y S/ 101, verificando que los resultados fueran S/ 90 y S/ 91, respectivamente.
 
 3. ¿Qué decisión corresponde si las cuatro pruebas aprueban, pero falta evidencia del análisis estático de la versión final? Justificar con la regla de liberación.
+
 Corresponde mantener la liberación pendiente, aunque las cuatro pruebas funcionales hayan sido aprobadas. Esto se debe a que la regla de liberación establece que deben cumplirse las cuatro metas: obtener un 100 % de pruebas aprobadas, validar el 100 % de los requisitos, no tener defectos de severidad alta abiertos y no presentar hallazgos de Ruff.
 Si falta la evidencia del análisis estático de la versión final, no es posible confirmar que se haya cumplido completamente este criterio. Por lo tanto, se debe ejecutar nuevamente Ruff sobre la versión final, registrar sus resultados y, si se cumplen todas las condiciones, autorizar la liberación del piloto.
