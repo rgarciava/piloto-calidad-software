@@ -5,7 +5,7 @@
 | Requisito |     Prueba    | Defecto | Corrección |  Estado  |
 |:---------:|:-------------:|:-------:|:----------:|:--------:|
 | RQ-01     | test_menor    | —       | —          | Aprobado |
-| RQ-02     | test_umbral   | DEF-01  | FIX-01     | Aprobado |
+| RQ-02     | test_umbral   | INC-01  | FIX-01     | Aprobado |
 | RQ-02     | test_mayor    | —       | —          | Aprobado |
 | RQ-03     | test_negativo | —       | —          | Aprobado |
 
